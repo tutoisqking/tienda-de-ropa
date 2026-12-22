@@ -12,7 +12,10 @@ const SHEET_CSV_URL = '';
 (function (root) {
   'use strict';
 
-  var DEMO_JSON_URL = '/data/productos_demo.json';
+  var BASE_PATH = (root.VIP_CONFIG && typeof root.VIP_CONFIG.basePath === 'string')
+    ? root.VIP_CONFIG.basePath.replace(/\/+$/, '')
+    : '/tienda-de-ropa';
+  var DEMO_JSON_URL = BASE_PATH + '/data/productos_demo.json';
   var CACHE_KEY = 'vipshop_catalog_csv_v1';
   var FETCH_TIMEOUT_MS = 9000;
 
@@ -105,8 +108,12 @@ const SHEET_CSV_URL = '';
     var m = u.match(/drive\.google\.com\/file\/d\/([\w-]+)/) ||
             u.match(/drive\.google\.com\/(?:open|uc|thumbnail)\?(?:[^#]*&)?id=([\w-]+)/);
     if (m) return 'https://drive.google.com/thumbnail?id=' + m[1] + '&sz=w1200';
-    if (/^https?:\/\//i.test(u) || u.charAt(0) === '/') return u;
-    if (/^[\w.\-\/]+\.(jpe?g|png|webp|avif|gif)$/i.test(u)) return '/' + u.replace(/^\.?\//, '');
+    if (/^https?:\/\//i.test(u)) return u;
+    if (u.charAt(0) === '/') {
+      if (BASE_PATH && u.indexOf(BASE_PATH + '/') !== 0 && /^\/(?:assets|data)\//i.test(u)) return BASE_PATH + u;
+      return u;
+    }
+    if (/^[\w.\-\/]+\.(jpe?g|png|webp|avif|gif)$/i.test(u)) return BASE_PATH + '/' + u.replace(/^\.?\//, '');
     return '';
   }
 

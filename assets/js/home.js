@@ -1,7 +1,8 @@
 /* VIP Shop — Inicio: prendas destacadas y conteo por categoría */
 (function () {
   'use strict';
-  var C = window.VIPCatalog, UI = window.VIPUI;
+  var C = window.VIPCatalog, UI = window.VIPUI, cfg = window.VIP_CONFIG || {};
+  var base = (typeof cfg.basePath === 'string' ? cfg.basePath : '/tienda-de-ropa').replace(/\/+$/, '');
   var box = document.getElementById('featured');
   if (!C || !UI || !box) return;
 
@@ -11,7 +12,7 @@
     if (feat.length < 4) {   // completa con las siguientes disponibles si hay pocas destacadas
       list.forEach(function (p) { if (feat.length < 4 && p.estado !== 'agotado' && feat.indexOf(p) === -1) feat.push(p); });
     }
-    var cards = feat.map(function (p) { return UI.createCard(p, '/catalogo/#producto=' + encodeURIComponent(p.id)); });
+    var cards = feat.map(function (p) { return UI.createCard(p, base + '/catalogo/#producto=' + encodeURIComponent(p.id)); });
     box.replaceChildren.apply(box, cards);
     UI.animateIn(cards);
     if (UI.refreshMotion) UI.refreshMotion();

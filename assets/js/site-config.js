@@ -2,6 +2,7 @@
 window.VIP_CONFIG = {
   "nombre": "VIP Shop",
   "demo": true,
+  "basePath": "/tienda-de-ropa",
   "whatsapp10": "6140000000",
   "zonaHoraria": "America/Chihuahua",
   "horario": [

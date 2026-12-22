@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# PENDIENTE (dominio_final): actualizar al publicar
+Sitemap: https://vip-shop.pages.dev/sitemap.xml

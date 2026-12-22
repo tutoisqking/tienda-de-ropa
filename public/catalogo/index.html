@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Catálogo de ropa, calzado y accesorios | VIP Shop Chihuahua</title>
+<meta name="description" content="Explora el catálogo de VIP Shop: filtra por categoría, talla y disponibilidad, mira cada prenda y apártala o pregunta por WhatsApp desde Chihuahua.">
+<link rel="canonical" href="https://vip-shop.pages.dev/catalogo/">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#F5F3EE">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="VIP Shop">
+<meta property="og:title" content="Catálogo de ropa, calzado y accesorios | VIP Shop Chihuahua">
+<meta property="og:description" content="Explora el catálogo de VIP Shop: filtra por categoría, talla y disponibilidad, mira cada prenda y apártala o pregunta por WhatsApp desde Chihuahua.">
+<meta property="og:url" content="https://vip-shop.pages.dev/catalogo/">
+<meta property="og:image" content="https://vip-shop.pages.dev/assets/img/og-vip-shop.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="/assets/css/styles.css">
+<script>document.documentElement.classList.add('js');if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('has-motion');}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ClothingStore","@id":"https://vip-shop.pages.dev/#negocio","name":"VIP Shop","url":"https://vip-shop.pages.dev/","image":"https://vip-shop.pages.dev/assets/img/og-vip-shop.jpg","description":"Tienda de ropa, calzado y accesorios con catálogo digital. Los clientes apartan por WhatsApp.","address":{"@type":"PostalAddress","addressLocality":"Chihuahua","addressRegion":"Chihuahua","addressCountry":"MX"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://vip-shop.pages.dev/"},{"@type":"ListItem","position":2,"name":"Catálogo","item":"https://vip-shop.pages.dev/catalogo/"}]}]}</script>
+</head>
+<body class="page-catalogo">
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<div class="demo-strip" role="note"><strong>WEB DEMO</strong> · Datos e imágenes ilustrativos</div>
+<header class="site-header" id="site-header">
+  <div class="container header__row">
+    <a class="brand" href="/" aria-label="VIP Shop, inicio">VIP<span class="brand__dot">·</span>SHOP</a>
+    <nav class="nav" id="site-nav" aria-label="Principal">
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/catalogo/" aria-current="page">Catálogo</a></li>
+        <li><a href="/nosotros/">Nosotros</a></li>
+        <li><a href="/contacto/">Contacto</a></li>
+      </ul>
+      <a class="btn btn--wa nav__wa" href="https://wa.me/526140000000?text=Hola%20VIP%20Shop%2C%20vengo%20de%20su%20cat%C3%A1logo%20digital%20y%20quiero%20preguntar%20por%20una%20prenda." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+    </nav>
+    <a class="btn btn--wa btn--sm header__wa" href="https://wa.me/526140000000?text=Hola%20VIP%20Shop%2C%20vengo%20de%20su%20cat%C3%A1logo%20digital%20y%20quiero%20preguntar%20por%20una%20prenda." target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp">WhatsApp</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="contenido">
+<section class="page-head">
+  <div class="container">
+    <nav class="crumbs" aria-label="Migas de pan"><a href="/">Inicio</a> <span aria-hidden="true">/</span> <span>Catálogo</span></nav>
+    <h1 class="display display--md">Catálogo VIP Shop</h1>
+    <p class="lead">Playeras, camisas, pantalones, chamarras, calzado y accesorios. Lo agotado se marca; lo que queda poco, también.</p>
+    <p class="demo-note" id="demo-note" hidden></p>
+  </div>
+</section>
+
+<section class="toolbar-wrap" aria-label="Buscar y filtrar prendas">
+  <div class="container">
+    <form class="toolbar" id="filters" role="search" autocomplete="off" onsubmit="return false">
+      <div class="search">
+        <label class="sr-only" for="q">Buscar prenda</label>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="Buscar por nombre, categoría o material" enterkeyhint="search">
+      </div>
+      <div class="chips chips--scroll" id="cat-chips" role="group" aria-label="Categoría"></div>
+      <div class="toolbar__row">
+        <div class="select">
+          <label for="talla">Talla</label>
+          <select id="talla"><option value="">Todas</option></select>
+        </div>
+        <div class="select">
+          <label for="orden">Ordenar</label>
+          <select id="orden">
+            <option value="destacados">Destacados</option>
+            <option value="menor-precio">Menor precio</option>
+            <option value="mayor-precio">Mayor precio</option>
+            <option value="novedades">Novedades</option>
+          </select>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="solo-disp" role="switch">
+          <span class="switch__ui" aria-hidden="true"></span>
+          <span class="switch__label">Solo disponibles</span>
+        </label>
+      </div>
+    </form>
+    <div class="results-bar">
+      <p id="count" class="muted" aria-live="polite">Cargando prendas…</p>
+      <button type="button" class="link-btn" id="clear-filters" hidden>Limpiar filtros</button>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" aria-label="Prendas">
+  <div class="container">
+    <div class="grid" id="grid" aria-live="polite">
+      <div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div><div class="skeleton-card"></div>
+    </div>
+    <div class="empty" id="empty" hidden>
+      <h2 class="h2">No encontramos prendas con esos filtros.</h2>
+      <p class="muted">Prueba con otra talla o categoría, o pregúntanos: quizá la tenemos y aún no está en el catálogo.</p>
+      <div class="cta-row">
+        <button type="button" class="btn btn--dark" id="empty-clear">Limpiar filtros</button>
+        <a class="btn btn--wa-ghost" href="https://wa.me/526140000000?text=Hola%20VIP%20Shop%2C%20vengo%20de%20su%20cat%C3%A1logo%20digital%20y%20quiero%20preguntar%20por%20una%20prenda." target="_blank" rel="noopener noreferrer">Preguntar por WhatsApp</a>
+      </div>
+    </div>
+    <div class="empty" id="error" hidden>
+      <h2 class="h2">No pudimos cargar el catálogo.</h2>
+      <p class="muted">Revisa tu conexión e intenta de nuevo. Si sigue igual, escríbenos y te mandamos las fotos por WhatsApp.</p>
+      <div class="cta-row">
+        <button type="button" class="btn btn--dark" id="retry">Reintentar</button>
+        <a class="btn btn--wa-ghost" href="https://wa.me/526140000000?text=Hola%20VIP%20Shop%2C%20vengo%20de%20su%20cat%C3%A1logo%20digital%20y%20quiero%20preguntar%20por%20una%20prenda." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a>
+      </div>
+    </div>
+    <noscript><p class="note">El catálogo necesita JavaScript. También puedes <a href="https://wa.me/526140000000?text=Hola%20VIP%20Shop%2C%20vengo%20de%20su%20cat%C3%A1logo%20digital%20y%20quiero%20preguntar%20por%20una%20prenda.">escribirnos por WhatsApp</a>.</p></noscript>
+  </div>
+</section>
+
+<dialog class="pdp" id="pdp" aria-labelledby="pdp-title">
+  <div class="pdp__sheet">
+    <button class="pdp__close" id="pdp-close" type="button" aria-label="Cerrar">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <div class="pdp__gallery">
+      <div class="pdp__main">
+        <img id="pdp-img" alt="" width="800" height="1000">
+        <span class="badge" id="pdp-badge" hidden></span>
+      </div>
+      <div class="pdp__thumbs" id="pdp-thumbs" role="group" aria-label="Más fotos"></div>
+    </div>
+    <div class="pdp__info">
+      <p class="micro" id="pdp-cat"></p>
+      <h2 class="pdp__title" id="pdp-title"></h2>
+      <p class="pdp__price"><span id="pdp-price"></span> <s id="pdp-old" hidden></s></p>
+      <p class="pdp__desc" id="pdp-desc"></p>
+
+      <fieldset class="opt" id="pdp-sizes-wrap">
+        <legend>Talla</legend>
+        <div class="chips" id="pdp-sizes"></div>
+      </fieldset>
+      <fieldset class="opt" id="pdp-colors-wrap">
+        <legend>Color</legend>
+        <div class="chips" id="pdp-colors"></div>
+      </fieldset>
+
+      <table class="facts">
+        <caption class="sr-only">Resumen de la prenda</caption>
+        <tbody>
+          <tr><th scope="row">Estado</th><td id="pdp-estado"></td></tr>
+          <tr><th scope="row">Precio</th><td id="pdp-price2"></td></tr>
+          <tr id="pdp-mat-row"><th scope="row">Material</th><td id="pdp-mat"></td></tr>
+        </tbody>
+      </table>
+
+      <p class="hint" id="pdp-hint" role="status" aria-live="polite"></p>
+      <div class="pdp__actions">
+        <a class="btn btn--wa btn--lg" id="pdp-wa" href="https://wa.me/526140000000?text=Hola%20VIP%20Shop%2C%20vengo%20de%20su%20cat%C3%A1logo%20digital%20y%20quiero%20preguntar%20por%20una%20prenda." target="_blank" rel="noopener noreferrer">Apartar / Preguntar por WhatsApp</a>
+        <button class="btn btn--ghost" id="pdp-copy" type="button">Copiar link de esta prenda</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+</main>
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a class="brand brand--lg" href="/" aria-label="VIP Shop, inicio">VIP<span class="brand__dot">·</span>SHOP</a>
+      <p>Catálogo digital de ropa, calzado y accesorios. Aparta tu prenda por WhatsApp; no vendemos en línea.</p>
+    </div>
+    <nav class="footer__col" aria-label="Pie de página">
+      <h2 class="micro">Explora</h2>
+      <ul>
+        <li><a href="/catalogo/">Catálogo completo</a></li>
+        <li><a href="/catalogo/?categoria=chamarras">Chamarras</a></li>
+        <li><a href="/catalogo/?categoria=calzado">Calzado</a></li>
+        <li><a href="/nosotros/">Nosotros</a></li>
+        <li><a href="/contacto/">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="footer__col">
+      <h2 class="micro">Visítanos <span class="tag-demo">(demo)</span></h2>
+      <address>Av. Demo 1234, Col. Centro, 31000 Chihuahua, Chih.</address>
+      <ul class="hours"><li><span>Lunes a sábado</span><span>11:00 – 20:00</span></li><li><span>Domingo</span><span>12:00 – 18:00</span></li></ul>
+      <p><a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=Chihuahua%2C+Chih." target="_blank" rel="noopener noreferrer">Cómo llegar <span aria-hidden="true">→</span></a></p>
+      
+    </div>
+  </div>
+  <div class="container footer__bar">
+    <p>© 2026 VIP Shop · Chihuahua, Chih.</p>
+    <p>Web Demo: datos e imágenes ilustrativos.</p>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="/assets/js/site-config.js" defer></script>
+<script src="/assets/js/catalog-source.js" defer></script>
+<script src="/assets/js/main.js" defer></script>
+<script src="/assets/js/catalog.js" defer></script>
+</body>
+</html>
